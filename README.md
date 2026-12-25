@@ -12,6 +12,24 @@ It is not a framework. It is what was left after eleven weeks of throwing things
 | Written by Codex, Claude and me | **523**, **170** and **73** |
 | Commits in the journal's Git | **991** |
 | Servers | **0** |
+| AI plans | **2**, $20 a month each |
+
+## What it gives you
+
+- **One memory for all your AI apps.** Rules, state and notes are files in one folder, so every agent reads the same ones.
+- **A log of everything.** Who did what, when, and where the proof is. One journal for all projects.
+- **Long memory.** A new chat starts from the files, where the old one stopped. Nothing depends on a chat history.
+- **Agents that talk to each other.** They pass jobs in `HANDOFFS.md`. One leads, the other checks, then they swap.
+- **Many projects, nothing lost.** Each has its own page and its own chat. I run nine.
+- **Looking back.** Every day becomes one page. Once a week it asks what I had to say twice, and a yes turns that into a rule.
+- **Work from anywhere.** The work lives on the computer, not in the chat. Pick it up from your phone with [Claude Code](https://code.claude.com/docs/en/remote-control) or [Codex](https://learn.chatgpt.com/docs/remote-connections) and it goes on in the same files.
+- **You have the last word.** Nothing is published, sent, paid or deleted without your yes.
+- **Two $20 plans are enough.** I run all of this on Claude Pro and ChatGPT Plus. When one hits its limit, the other goes on from the same files. For the quality, look at what came out: [dodon.one](https://dodon.one/), [Roast My Business](https://github.com/kirilldodon2-ux/roast-my-business), [Unwrap My Year](https://github.com/kirilldodon2-ux/unwrap-my-year), [Fly My Doodle](https://github.com/kirilldodon2-ux/fly-my-doodle).
+- **Nothing else to rent.** No server and no database. Text files and Git.
+
+**Works with** Claude Code and Codex, every day, here. Cursor, Google Antigravity, GitHub Copilot, Gemini CLI, Windsurf, OpenCode and Zed read the same `AGENTS.md`, so they can join. I have not run the system with them yet.
+
+**Whose taste is in it?** Yours. My plans, clients and taste stay at home. The books come empty, and five of my notes are there to show what a note looks like.
 
 ## The map
 
@@ -103,4 +121,8 @@ It runs on my Mac. I have not tried it on Windows or Linux.
 
 ---
 
-Made by [Kirill Dodon](https://dodon.one/), Codex and Claude.
+## Who made this
+
+I am [Kirill Dodon](https://dodon.one/). I make websites, Mac apps and films with AI agents, and I built this because I kept losing track of them. The ideas and the last word are mine, most of the typing is Codex and Claude. Say hello: [hello@dodon.one](mailto:hello@dodon.one).
+
+[MIT](LICENSE). Take it, change it, use it at work. The handwriting on the map is [Caveat](https://github.com/googlefonts/caveat).
