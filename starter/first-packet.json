@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "operation_id": "kite-first-day",
+  "project_id": "KITE",
+  "register_project": {
+    "name": "Paper Kite",
+    "path": "projects/kite",
+    "chat": "Its own chat"
+  },
+  "activities": [
+    {
+      "occurred_at": "2026-12-25",
+      "actor": "Human",
+      "event_type": "idea",
+      "channel": "chat",
+      "summary": "The price should steam, like the cup does",
+      "evidence_ref": "projects/kite/PROJECT.md",
+      "next_action": "Try it on one tea first"
+    }
+  ]
+}
