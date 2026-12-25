@@ -23,7 +23,7 @@ It is not a framework. It is what was left after eleven weeks of throwing things
 - **Many projects, nothing lost.** Each has its own page and its own chat. I run nine.
 - **Looking back.** Every day becomes one page. Once a week it asks what I had to say twice, and a yes turns that into a rule.
 - **Work from anywhere.** The work lives on the computer, not in the chat. Pick it up from your phone with [Claude Code](https://code.claude.com/docs/en/remote-control) or [Codex](https://learn.chatgpt.com/docs/remote-connections) and it goes on in the same files.
-- **You have the last word.** Nothing is published, sent, paid or deleted without your yes.
+- **Human first.** You have the last word. Nothing is published, sent, paid or deleted without your yes.
 - **Two $20 plans are enough.** I run all of this on Claude Pro and ChatGPT Plus. When one hits its limit, the other goes on from the same files. For the quality, look at what came out: [dodon.one](https://dodon.one/), [Roast My Business](https://github.com/kirilldodon2-ux/roast-my-business), [Unwrap My Year](https://github.com/kirilldodon2-ux/unwrap-my-year), [Fly My Doodle](https://github.com/kirilldodon2-ux/fly-my-doodle).
 - **Nothing else to rent.** No server and no database. Text files and Git.
 
