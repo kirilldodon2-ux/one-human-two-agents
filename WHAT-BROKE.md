@@ -14,11 +14,11 @@ Things that looked clever and things that went stale. Dates and numbers are from
 
 **One release, four places.** On 22 December the current release of one project was written down in four places. The journal had it right. The other three were old, and the one that owns the answer was the oldest. Hence the "Now" block, ten lines, changed in the same turn as the release.
 
-**The front door.** The hub's own first page still describes a seven-day experiment from October. Its last overall review is from 21 November. Found while making this repository. Not fixed yet.
+**The front door.** Until 25 December the hub's own first page described a seven-day experiment from October. Its last overall review was a month old. Nobody noticed, because the agents read the rules and skip the front page. Found while making this repository, rewritten the same night.
 
-**The register.** It lists six projects. The studio's own site, the films and the skills are not among them. Found the same way. Not fixed yet.
+**The register.** It listed six projects. The studio's own site, the films and the skills were not among them, so their milestones all landed in the common pile. Found the same way. Now it lists nine.
 
-**Jobs without an end.** Handoffs from 14 December are still on the open list. The rule says seven days.
+**Jobs without an end.** Handoffs from 14 December were still on the open list on the 25th. The rule says seven days. When we checked them one by one, most were long done. Doing the job and crossing it off turned out to be two different jobs.
 
 ## Went wrong quietly
 
@@ -26,6 +26,6 @@ Things that looked clever and things that went stale. Dates and numbers are from
 
 **"All checks are green."** Twice in one week they were not. A check now shows its exit code, or the report says that it did not run.
 
-**Real names in a test.** The tests of the journal used two real client names as sample data. Private folder, no harm, but one careless push away from it. In here they are invented. In the studio they are still to be replaced.
+**Real names in a test.** The tests of the journal used two real client names as sample data. Private folder, no harm, but one careless push away from it. Now they are invented, here and in the studio.
 
 **The same taste, explained again.** In one week a word search counted 111 complaints and 68 compliments, with some noise in both. Many of the complaints were about things already written down. A rule that nobody checks is a wish, so the ones that can be measured are becoming scripts.

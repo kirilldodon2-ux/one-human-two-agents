@@ -8,14 +8,19 @@ It is not a framework. It is what was left after eleven weeks of throwing things
 
 | 10 October to 25 December 2026 | |
 |---|---|
-| Rows in the journal | **764** |
-| Written by Codex, Claude and me | **523**, **168** and **73** |
-| Commits in the journal's Git | **982** |
+| Rows in the journal | **766** |
+| Written by Codex, Claude and me | **523**, **170** and **73** |
+| Commits in the journal's Git | **991** |
 | Servers | **0** |
 
 ## The map
 
-<img src="media/map.svg" alt="The human has the last word. Codex and Claude lead and check in turns. Both use the same plain files: rules, state, handoffs, journal and memory. Days become digests, Mondays become retros, and a human yes makes a rule." width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/map-still.svg">
+  <img src="media/map.svg" alt="One line through the studio. I say a thing once. Codex and Claude lead and check in turns, in nine project rooms. I look at it: no sends it back and they swap, yes ships it. One door writes one row at a time into a journal of 766 rows. On Monday they look for what I said twice, and my yes makes it a rule." width="100%">
+</picture>
+
+The red dot is one job. It gets a no first, goes round again and comes back with a yes. The numbers and the strip are the real journal. The two red marks on the strip are only an example.
 
 ## See it move
 
